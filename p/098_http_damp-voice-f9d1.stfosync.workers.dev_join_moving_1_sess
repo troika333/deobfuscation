@@ -1,6 +1,0 @@
-REQUEST GET https://damp-voice-f9d1.stfosync.workers.dev/join?moving=1&sessionTime=31&name=Berrysigma245&jobId=b713894e-f26a-49f0-aff5-e54e97869840&startTime=1796765646&userId=9372648373&placeId=10191847911
-BODY: 
-HEADERS: nil
-
-RESPONSE 200
-{"success":true}

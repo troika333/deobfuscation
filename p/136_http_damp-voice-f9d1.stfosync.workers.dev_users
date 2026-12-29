@@ -1,6 +1,0 @@
-REQUEST GET https://damp-voice-f9d1.stfosync.workers.dev/users
-BODY: 
-HEADERS: nil
-
-RESPONSE 200
-["Berrysigma245"]

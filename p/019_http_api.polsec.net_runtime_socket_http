@@ -1,6 +1,0 @@
-REQUEST POST https://api.polsec.net/runtime/socket/http
-BODY: {"a":"7233714318196","c":[3],"b":"Qy-j9cQvgPdKbiaJHEEuvunukxCZZ-M0BSXqGa0ysfU","d":{"a":0,"c":1,"b":4,"e":{"a":[],"f":"7233714318196","b":["429522d1561c73cbf0bc86881d686776","862d23d60f583b524c79c79fb5357315","wl3_92887de971f78bdb12c2611e9d739e75","327078605","35819370282","0"]},"d":3}}
-HEADERS: table: 0xd4b810876fea2488
-
-RESPONSE 200
-{"a":1,"b":4,"c":1,"d":200,"e":{"a":496179758495,"b":1332093432695,"c":2771150198501,"d":18463455206207,"e":"Valid key"}}

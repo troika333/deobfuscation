@@ -1,5 +1,0 @@
-REQUEST POST https://api.polsec.net/runtime/socket/http
-BODY: {"a":"7233714318196","c":[5],"b":"Qy-j9cQvgPdKbiaJHEEuvunukxCZZ-M0BSXqGa0ysfU"}
-HEADERS: table: 0xf8948e892ac713c1
-
-RESPONSE 204

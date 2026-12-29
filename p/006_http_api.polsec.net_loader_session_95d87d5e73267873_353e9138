@@ -1,6 +1,0 @@
-REQUEST GET https://api.polsec.net/loader/session/95d87d5e73267873/353e91388d176f39?socket=1
-BODY: 
-HEADERS: nil
-
-RESPONSE 200
-{"a":"7233714318196","b":"Qy-j9cQvgPdKbiaJHEEuvunukxCZZ-M0BSXqGa0ysfU"}

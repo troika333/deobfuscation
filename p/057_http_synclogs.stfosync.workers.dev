@@ -1,5 +1,0 @@
-REQUEST POST https://synclogs.stfosync.workers.dev
-BODY: {"content":"game:GetService(\"TeleportService\"):TeleportToPlaceInstance(\"10191847911\", \"b713894e-f26a-49f0-aff5-e54e97869840\", game:GetService(\"Players\").LocalPlayer)"}
-HEADERS: table: 0x8ae260d9984988d9
-
-RESPONSE 204
